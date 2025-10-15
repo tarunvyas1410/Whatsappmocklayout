@@ -1,0 +1,37 @@
+{
+  "chats": [
+    {
+      "id": "1",
+      "name": "Kishan",
+      "avatar": "/avatar/kishan.jpg",
+      "messages": [
+        { "id": "m1", "text": "Where are you?", "from": "them", "time": "2025-09-04T10:00:00Z", "read": false },
+        { "id": "m2", "text": "At home", "from": "me", "read": true }
+      ]
+    },
+    {
+      "id": "2",
+      "name": "Varun",
+      "avatar": "/avatar/varun.jpg",
+      "messages": [
+        { "id": "m3", "text": "Thanku!", "from": "them", "time": "2025-09-04T10:00:00Z", "read": false }
+      ]
+    },
+    {
+      "id": "3",
+      "name": "Mummy",
+      "avatar": "/avatar/mummy.jpg",
+      "messages": [
+        { "id": "m4", "text": "Good Morning", "from": "them", "time": "2025-09-03T06:00:00Z", "read": true }
+      ]
+    },
+    {
+      "id": "4",
+      "name": "Komal",
+      "avatar": "/avatar/komal.jpg",
+      "messages": [
+        { "id": "m5", "text": "Where are you!", "from": "them", "time": "2025-09-03T06:00:00Z", "read": true }
+      ]
+    }
+  ]
+}
